@@ -62,3 +62,8 @@ Developed an interactive Business Intelligence dashboard to explore retail sales
 Barpati Srivallika
 
 **Project Type:** Business Intelligence & Data Analytics
+## Live Tableau Dashboard
+
+View the interactive dashboard here:
+
+https://public.tableau.com/app/profile/srivallika.barpati/viz/Sales_Performance_Dashboard_17974297163630/Dashboard1
